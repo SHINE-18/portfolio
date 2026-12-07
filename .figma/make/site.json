@@ -1,0 +1,10 @@
+{
+  "description": "A personal portfolio showcasing Shine Gamit’s work, projects, and background, helping visitors explore their experience and connect with them.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
