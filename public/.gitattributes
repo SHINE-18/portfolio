@@ -1,2 +1,4 @@
 # AgentPlat packages this default favicon directly from source without LFS hydration.
 favicon.png -filter -diff -merge -text
+# Package portfolio images directly as standard Git blobs so CI/CD hosts without LFS hydration serve real assets.
+img/** -filter -diff -merge -text
